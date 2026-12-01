@@ -118,7 +118,7 @@ def set_sample(sample_text: str):
     st.session_state.input_text = sample_text
 
 st.title("🥸 OjisanGPT")
-st.caption("現代日本語をおじさん構文に変換するAI（クラウド動作・スマホ軽量版）")
+st.caption("日本語をおじさん構文に変換するAI（クラウド動作・スマホ軽量版）")
 
 proc = ensure_llama_server()
 if proc is not None and proc.poll() is not None:
@@ -138,7 +138,7 @@ with col2:
     st.button("🙏 お礼", on_click=set_sample, args=("今日は本当にありがとうございました。",), use_container_width=True)
 
 user_text = st.text_area(
-    "現代日本語を入力してください",
+    "日本語を入力してください",
     key="input_text",
     height=110,
     placeholder="例：明日の朝、大事な会議があるので今日は早く寝ます。",
